@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://temoraindonesia.github.io/sitemap.xml
